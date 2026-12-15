@@ -212,12 +212,30 @@ export default function Roadmap() {
         >
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-amber-400">The Story So Far</p>
           <h1 className="mb-5 max-w-4xl text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-background sm:text-6xl">
-            From Desert Labs to the Colorado River
+            From a Single Field to a Restored Region
           </h1>
           <p className="text-pretty text-base leading-relaxed text-secondary/75 sm:text-lg">
-            Proven physics. A new context. An unproven application. Here's how we get from thirty years of greenhouse innovation to testing whether the same cooling can save water in open American fields.
+            Thirty years of greenhouse innovation laid the foundation. Our roadmap begins with open-field research and looks toward a future of thriving farms, resilient water systems and restored desert ecosystems.
           </p>
         </motion.div>
+
+        <section className="mb-16">
+          <h2 className="text-3xl font-semibold text-background mb-4">Beyond containment. Toward restoration.</h2>
+          <p className="text-secondary/75 mb-8">Protecting communities from environmental damage is essential. Our longer-term ambition is to help create the conditions for ecological and economic renewal.</p>
+          <div className="grid sm:grid-cols-3 gap-5">
+            {[
+              ["01", "Suppression", "Control dust and reduce immediate harm from exposed lakebeds."],
+              ["02", "Mitigation", "Stabilize water systems and protect existing communities and habitats."],
+              ["03", "Restoration", "Explore pathways to healthier ecosystems, productive agriculture and renewed regional investment."]
+            ].map(([number, title, body]) => (
+              <div key={number} className="rounded-xl border border-border/20 p-6">
+                <p className="text-amber-400 text-xs font-semibold mb-3">{number}</p>
+                <h3 className="text-xl font-semibold text-background mb-3">{title}</h3>
+                <p className="text-secondary/75 text-sm leading-relaxed">{body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* Narrative Acts */}
         <div className="space-y-0">
