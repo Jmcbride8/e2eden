@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X, User, Briefcase, Settings, LogOut, Users, Calendar, Shield, ListChecks, TrendingUp, Inbox, Info } from "lucide-react";
+import { Menu, X, User, Briefcase, Settings, LogOut, Users, Calendar, Shield, ListChecks, TrendingUp, Inbox, Info, Handshake } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { createPageUrl } from "../../utils";
 import { base44 } from "@/api/base44Client";
@@ -28,6 +28,7 @@ export default function UserMenu() {
     ...(user?.role === 'admin' ? [
       { icon: Briefcase, label: "Projects", path: createPageUrl("Projects") },
       { icon: Users, label: "CRM", path: createPageUrl("CRM") },
+      { icon: Handshake, label: "Partnerships", path: createPageUrl("Partnerships") },
     ] : []),
     ...(user?.role === 'admin' || user?.company ? [
       { icon: Calendar, label: "Conferences", path: createPageUrl("Conferences") },
