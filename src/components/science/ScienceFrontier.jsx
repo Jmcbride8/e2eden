@@ -12,7 +12,7 @@ const COLUMNS = [
   {
     tag: "Our hypothesis",
     title: "It may extend to open fields",
-    body: "Saline-water cooling walls may lower net freshwater requirements in open-field and semi-open desert agriculture by reducing evaporative demand downwind of the wall. This has not yet been demonstrated at field scale.",
+    body: "Saline-water cooling walls may lower net freshwater requirements in open-field and semi-open desert agriculture by reducing evaporative demand downwind of the wall. Field-scale validation is our next research milestone.",
   },
   {
     tag: "Proposed research",
