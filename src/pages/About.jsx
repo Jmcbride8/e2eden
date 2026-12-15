@@ -16,8 +16,11 @@ export default function About() {
     queryFn: () => base44.entities.Team.list('sort_order')
   });
 
-  const teamMembers = allMembers.filter(m => !m.section || m.section === 'Team');
-  const partners = allMembers.filter(m => m.section === 'Partners');
+  // Hide the former member from About without modifying the stored record.
+  const hiddenNames = new Set(['bill bridget', 'william bridget', 'bill bridge', 'william bridge']);
+  const visibleMembers = allMembers.filter(m => !hiddenNames.has((m.name || '').trim().toLowerCase().replace(/\s+/g, ' ')));
+  const teamMembers = visibleMembers.filter(m => !m.section || m.section === 'Team');
+  const partners = visibleMembers.filter(m => m.section === 'Partners');
 
   useEffect(() => {
     const checkAdmin = async () => {
