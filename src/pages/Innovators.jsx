@@ -81,7 +81,8 @@ export default function Innovators() {
                 onClick={() => window.open("https://youtu.be/P4YCZgfchO0?si=H4k0zZHMp1PgCri1", "_blank")}
               >
                 <img
-                  src={getHomeImg("charlie_paton_portrait", "https://greenhouse.agency/wp-content/uploads/charlie-paton-copy.jpg")}
+                  src={getHomeImg("charlie_paton_portrait", "https://cdn.sanity.io/images/qm4f275k/production/eb020fb7c1b7a73581f408fdd6fb310cb9af3904-726x480.jpg?auto=format&w=900")}
+                  onError={(event) => { const img = event.currentTarget; if (!img.dataset.fallback) { img.dataset.fallback = "true"; img.src = "https://cdn.sanity.io/images/qm4f275k/production/eb020fb7c1b7a73581f408fdd6fb310cb9af3904-726x480.jpg?auto=format&w=900"; } else if (img.dataset.fallback === "true") { img.dataset.fallback = "video"; img.src = "https://i.ytimg.com/vi/P4YCZgfchO0/hqdefault.jpg"; } }}
                   alt="Charlie Paton"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
