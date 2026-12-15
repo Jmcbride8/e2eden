@@ -43,6 +43,12 @@ export default function Layout({ children, currentPageName }) {
             </div>
           </div>
           <ProjectsDropdown />
+          <div className="relative group">
+            <button className="px-4 py-2 text-sm rounded-lg text-white/70 hover:text-white hover:bg-white/10">The Water Crisis</button>
+            <div className="absolute left-0 w-48 bg-black/95 border border-white/10 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all py-2">
+              <Link to="/WaterWars" className="block px-4 py-2 text-sm text-white/70 hover:text-white hover:bg-white/10">The Water Wars</Link>
+            </div>
+          </div>
           <Link to={createPageUrl("Roadmap")} className="px-4 py-2 text-sm rounded-lg transition-all text-white/70 hover:text-white hover:bg-white/10">
             Roadmap
           </Link>
