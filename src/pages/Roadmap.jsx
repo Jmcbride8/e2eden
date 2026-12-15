@@ -45,7 +45,7 @@ const chapters = [
     label: "Regional terraforming & restoration",
     title: "Pacific-to-Salton Sea: A Regional Water System",
     description:
-      "Act II proves one component. Act III asks whether the pieces can be combined into a water system for an entire region — ocean intake, conveyance tunnels, receiving works, farm cooling and salt management working as one. This is the most ambitious step in the roadmap: a terraforming and restoration concept that is neither approved nor yet economic. E2Eden’s 2023 proposal is where the idea is being examined.",
+      "Act II would test one component. Act III asks whether the pieces can be combined into a water system for an entire region — ocean intake, conveyance tunnels, receiving works, farm cooling and salt management working as one. This is the most ambitious step in the roadmap: a terraforming and restoration concept that is neither approved nor yet economic. E2Eden’s 2023 proposal outlines the concept for further evaluation.",
     component: SaltonSeaInfrastructure,
   },
   {
