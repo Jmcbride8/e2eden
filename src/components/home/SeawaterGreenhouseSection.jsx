@@ -64,7 +64,7 @@ export default function SeawaterGreenhouseSection() {
             Standing on the Shoulders of Giants
           </h2>
           <p className="text-xl text-white/70 leading-relaxed w-full">
-            We are building on 30+ years of saltwater-cooling work from our partner{" "}
+            We are building on 30+ years of saltwater-cooling work pioneered by Charlie Paton and{" "}
             <a
               href="https://www.seawatergreenhouse.com"
               target="_blank"
