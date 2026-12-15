@@ -1,7 +1,7 @@
 import React from "react";
 import { useAuth } from '@/lib/AuthContext';
 import { Link, useLocation } from "react-router-dom";
-import { Home, Lightbulb, Map, DollarSign } from "lucide-react";
+import { Home, Lightbulb, Map, DollarSign, Droplets } from "lucide-react";
 import { createPageUrl } from "../../utils";
 
 export default function MobileNav() {
@@ -13,6 +13,7 @@ export default function MobileNav() {
   const navItems = [
     { name: "Home", icon: Home, path: createPageUrl("Home") },
     { name: "Innovations", icon: Lightbulb, path: createPageUrl("Technology") },
+    { name: "Water Wars", icon: Droplets, path: "/WaterWars" },
     { name: "Roadmap", icon: Map, path: createPageUrl("Roadmap") },
     ...(isAdmin
       ? [
