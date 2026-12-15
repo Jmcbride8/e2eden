@@ -81,11 +81,26 @@ export default function About() {
               About E2Eden
             </h1>
             <p className="text-xl text-white/70 leading-relaxed max-w-2xl">
-              A global team dedicated to revolutionizing agriculture and securing water for the next generation.
+              We bring the spirit of Silicon Valley innovation to one of civilization’s oldest challenges: making water and food abundant.
             </p>
           </motion.div>
         </div>
       </div>
+
+      <section className="px-6 sm:px-12 py-16 bg-black">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+          {[
+            ["Why water?", "Water built civilizations. Scarcity now pits farms, cities and ecosystems against one another. We believe ingenuity can change that equation."],
+            ["Why now?", "Decades of saltwater greenhouse innovation offer a foundation for a new approach to open-field farming. Advances in sensing and engineering open new possibilities for testing and scaling it."],
+            ["Why us?", "Our roots in technology and engineering shape our approach: challenge assumptions, test ideas in the field and build solutions that make economic sense."]
+          ].map(([title, body]) => (
+            <div key={title} className="border-t border-amber-400/50 pt-6">
+              <h2 className="text-2xl font-bold text-white mb-4">{title}</h2>
+              <p className="text-white/70 leading-relaxed">{body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* Team Members Section */}
       <section className="px-6 sm:px-12 bg-black">
