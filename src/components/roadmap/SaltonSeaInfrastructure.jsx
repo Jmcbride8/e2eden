@@ -23,7 +23,7 @@ export default function SaltonSeaInfrastructure() {
   return (
     <div id="salton-sea-infrastructure">
       <p className="mb-7 text-pretty text-base leading-relaxed text-secondary/75 sm:text-lg">
-        Bring Pacific seawater to the Salton Sea at regional scale, then route lake brine inland to cool farms and manage the remaining salt. The import system is not a prerequisite for the earlier field trials or pilot.
+        The long-term concept would bring Pacific seawater to the Salton Sea at regional scale, then route suitable brine inland for farm cooling and salt management, subject to feasibility, environmental review and approvals. The import system is not a prerequisite for the earlier field trials or pilot.
       </p>
       <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-secondary/60">The proposed system · E2Eden’s 2023 concept</p>
       <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
