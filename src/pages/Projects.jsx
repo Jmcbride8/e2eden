@@ -178,7 +178,7 @@ export default function Projects() {
           {activeTab === "projects" && (
             <div>
               <h2 className="text-3xl font-bold text-white mb-2">All Projects</h2>
-              <p className="text-white/40">Browse our complete portfolio of engineering and farming initiatives worldwide</p>
+              <p className="text-white/40">Explore historical Seawater Greenhouse deployments and proposed E2Eden initiatives. E2Eden is pre-revenue and has no completed U.S. commercial deployment.</p>
             </div>
           )}
           {activeTab === "companies" && (
