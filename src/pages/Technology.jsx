@@ -83,7 +83,7 @@ export default function Technology() {
           </div>
           <h1 className="text-5xl sm:text-6xl font-bold mb-6">Saltwater Cooling Walls</h1>
           <p className="text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
-            We substitute saltwater for fresh — cooling farms with brackish water unsuitable for drinking or irrigation, where a site has a usable supply. The cooling physics is established. The open-field application is what we are setting out to prove.
+            Building on Charlie Paton’s Seawater Greenhouse technology, we propose to use suitable saline water for evaporative cooling rather than freshwater. The cooling physics is established; net freshwater savings in open U.S. fields remain to be validated.
           </p>
         </motion.div>
 
@@ -271,7 +271,7 @@ export default function Technology() {
           <div className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-4">...Where desalinated water is hard to justify...</h2>
              <p className="text-white/70 text-lg leading-relaxed mb-8">
-               Delivered desalinated supply costs roughly five times more per acre-foot than an irrigated field crop can pay for its water.
+               Illustrative benchmark comparison: delivered desalinated water can cost substantially more per acre-foot than the gross crop value attributable to that water.
              </p>
             <div className="grid md:grid-cols-2 gap-8">
               <motion.div
@@ -360,7 +360,7 @@ export default function Technology() {
                   </div>
                 )}
               </div>
-              <p className="text-white/40 text-xs mt-6">All figures in dollars per acre-foot. Indicative published benchmarks, not project measurements.</p>
+              <p className="text-white/40 text-xs mt-6">All figures in dollars per acre-foot. Illustrative economic comparisons using indicative benchmarks, not E2Eden project measurements or guaranteed prices.</p>
               <p className="mt-8 text-white/70 text-sm leading-relaxed">
                 Desalinated supply costs well over <span className="text-white font-semibold">100x</span> what a Colorado River farm pays for the same acre-foot of water — and roughly five times what a field crop can return on it.
               </p>
@@ -457,7 +457,7 @@ export default function Technology() {
             { 
               title: "What we use", 
               icon: <Droplet className="w-8 h-8 text-cyan-400" />,
-              body: "Brackish groundwater — saline water that cannot be used for drinking or irrigation without treatment. Where a site has a usable supply, it is a far cheaper cooling input than freshwater. Availability varies by location, and assessing it is part of our field program." 
+              body: "Brackish groundwater — saline water that cannot be used for drinking or irrigation without treatment. Where a site has a usable supply, it could offer a lower-cost cooling input, subject to pumping, treatment and salt-management costs. Availability varies by location, and assessing it is part of our field program." 
             },
             { 
               title: "What we replace", 
