@@ -17,7 +17,7 @@ const COLUMNS = [
   {
     tag: "Proposed research",
     title: "Measured, not asserted",
-    body: "Instrumented field trials will quantify cooling reach, net freshwater savings, crop stress and yield, salt and soil impacts, and economics under real desert conditions, with results published as measured.",
+    body: "Proposed instrumented field trials would quantify cooling reach, net freshwater savings, crop stress and yield, salt and soil impacts, and economics under real desert conditions, with results published as measured.",
   },
 ];
 
@@ -50,7 +50,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
             The Science Is Established. The Next Frontier Must Be Proven.
           </h2>
           <p className="text-xl text-white/70 leading-relaxed max-w-4xl mb-14">
-            Decades of evaporative-cooling research demonstrate that saline water can be used to create cooler, more humid growing environments. E2Eden's next challenge is determining whether these benefits can extend beyond enclosed greenhouses into commercially viable open-field agriculture. Our research will measure cooling persistence, crop response, net freshwater savings, environmental impacts, and economic performance under real desert conditions.
+            Decades of evaporative-cooling research demonstrate that saline water can be used to create cooler, more humid growing environments. E2Eden's next challenge is determining whether these benefits can extend beyond enclosed greenhouses into commercially viable open-field agriculture. Our proposed research would measure cooling persistence, crop response, net freshwater savings, environmental impacts, and economic performance under real desert conditions.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
