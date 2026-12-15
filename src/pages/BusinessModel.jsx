@@ -55,7 +55,7 @@ export default function BusinessModel() {
           </div>
           <h1 className="text-5xl sm:text-6xl font-bold mb-6">Make Money to Make a Difference</h1>
           <p className="text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
-            Our proposed business model seeks to align profit with purpose by monetizing independently verified water conservation, if technically, legally and commercially viable.
+            Our business vision aligns profit with purpose: turning verified water conservation into economic value.
           </p>
         </motion.div>
 
@@ -73,7 +73,7 @@ export default function BusinessModel() {
               key: "approach_covers",
               title: "Removing the Covers",
               subtitle: "Open-Air Cooling Walls",
-              body: "The USA grows mechanized field crops that require heavy equipment and large spaces. Traditional greenhouse covers would block machinery and reduce efficiency. We propose to evaluate open-air saltwater cooling walls designed to accommodate mechanized American agriculture; their climate benefits and economics remain to be validated in U.S. fields.",
+              body: "The USA grows mechanized field crops that require heavy equipment and large spaces. Traditional greenhouse covers would block machinery and reduce efficiency. Our proposed open-air cooling walls are designed around the needs of mechanized American agriculture. Field validation is the next milestone.",
               defaultImg: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&h=400&fit=crop"
             },
             {
@@ -87,14 +87,14 @@ export default function BusinessModel() {
               key: "approach_profit",
               title: "Built for Profit",
               subtitle: "Water as Revenue",
-              body: "The long-term business model is built on water saved rather than crop margin. That depends on a district or market recognizing independently verified savings — which is why measurement sits at the center of our research, not at the end of it. No conservation payment, credit or water sale is assumed until the savings are demonstrated and a buyer agrees to pay for them.",
+              body: "The long-term business model is built on water saved rather than crop margin. That depends on a district or market recognizing independently verified savings — which is why measurement sits at the center of our research, not at the end of it. Commercialization would follow verified savings and agreements with water buyers.",
               defaultImg: "https://images.unsplash.com/photo-1460925895917-afdab36c3a3f?w=600&h=400&fit=crop"
             },
             {
               key: "approach_capital",
               title: "Capital Markets Access",
               subtitle: "Silicon Valley Velocity",
-              body: "We intend to pursue venture and other appropriate funding to support staged research, pilot validation and eventual commercialization. Capital availability and deployment timelines are not assured.",
+              body: "Our funding strategy is designed to take us from research to pilot validation and, ultimately, commercial scale.",
               defaultImg: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop"
             }].
             map((card, idx) =>
