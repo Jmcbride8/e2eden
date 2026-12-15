@@ -131,7 +131,7 @@ export default function Home() {
           </span>
         </h2>
         <p className="text-sm mt-2 leading-relaxed max-w-sm text-white/90">
-          Building on Charlie Paton’s Seawater Greenhouse technology, E2Eden proposes to test whether saline-water cooling can reduce freshwater demand in open desert farmland. E2Eden is a pre-revenue, seed-stage company with submitted proposals and early evaluation underway; it has no completed U.S. commercial deployment.
+          Building on Charlie Paton’s pioneering Seawater Greenhouse technology, we aim to bring saltwater cooling to open-field agriculture. Our next step: field validation in the American Southwest.
         </p>
         <div className="mt-3 mb-0 lg:mb-0">
           <div className="flex flex-wrap gap-3">
@@ -163,7 +163,7 @@ export default function Home() {
           )}
           {selectedPhase === "Saltwater Farms" && (
             <p className="text-white/40 text-[11px] mt-2 max-w-[260px]">
-              The proposed research program — evaluating saltwater cooling in open U.S. fields before considering regional scale.
+              Our next frontier: saltwater cooling for open American fields, with a vision for regional scale.
             </p>
           )}
         </div>
@@ -357,7 +357,7 @@ export default function Home() {
               </div>
               <h2 className="text-5xl font-bold mb-6 text-white">Saltwater Cooling Walls</h2>
               <p className="text-xl mb-0 text-white/70">
-                A powerfully simple idea: a cardboard wall continuously drenched in saltwater, cooling the air that moves across a field. What previous greenhouse work established is the cooling physics. Our proposed field research would measure how much cooling reaches a crop and whether it reduces net freshwater use.
+                A powerfully simple idea: a cardboard wall continuously drenched in saltwater, cooling the air that moves across a field. What previous greenhouse work established is the cooling physics. Our next research milestone is to measure cooling reach and net freshwater savings in open fields.
               </p>
             </motion.div>
 
@@ -403,7 +403,7 @@ export default function Home() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
               className="text-sm leading-relaxed text-white/50 max-w-4xl mb-12">
-              These figures are reported results from Seawater Greenhouse research in enclosed greenhouse systems. They are not yet verified for open-field agriculture, and their transferability to the specific climatic regions we intend to deploy in — extreme heat, very low humidity, high evaporative demand — remains to be demonstrated. Testing that transferability, region by region, is the purpose of our proposed field trials.
+              Reported Seawater Greenhouse results from enclosed growing systems. E2Eden’s proposed field trials would explore how these benefits translate to open desert agriculture.
             </motion.p>
 
             {/* Hero Image */}
