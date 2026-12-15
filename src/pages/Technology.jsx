@@ -83,7 +83,7 @@ export default function Technology() {
           </div>
           <h1 className="text-5xl sm:text-6xl font-bold mb-6">Saltwater Cooling Walls</h1>
           <p className="text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
-            Building on Charlie Paton’s Seawater Greenhouse technology, we propose to use suitable saline water for evaporative cooling rather than freshwater. The cooling physics is established; net freshwater savings in open U.S. fields remain to be validated.
+            Building on Charlie Paton’s Seawater Greenhouse technology, our approach uses saline water as a cooling medium to help reduce freshwater demand. The next frontier is validating its performance in open U.S. fields.
           </p>
         </motion.div>
 
@@ -360,7 +360,7 @@ export default function Technology() {
                   </div>
                 )}
               </div>
-              <p className="text-white/40 text-xs mt-6">All figures in dollars per acre-foot. Illustrative economic comparisons using indicative benchmarks, not E2Eden project measurements or guaranteed prices.</p>
+              <p className="text-white/40 text-xs mt-6">Illustrative economics based on published benchmarks. Dollars per acre-foot.</p>
               <p className="mt-8 text-white/70 text-sm leading-relaxed">
                 Desalinated supply costs well over <span className="text-white font-semibold">100x</span> what a Colorado River farm pays for the same acre-foot of water — and roughly five times what a field crop can return on it.
               </p>
