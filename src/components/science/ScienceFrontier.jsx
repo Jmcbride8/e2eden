@@ -5,19 +5,19 @@ import { createPageUrl } from "@/utils";
 
 const COLUMNS = [
   {
-    tag: "Established",
-    title: "Evaporative cooling works",
-    body: "Evaporative cooling is well-understood physics, and Seawater Greenhouse deployments have demonstrated saltwater cooling inside enclosed, high-humidity structures across a range of arid climates. Those results come from covered greenhouses, not open fields.",
+    tag: "The Breakthrough",
+    title: "Cool with saltwater.",
+    body: "Charlie Paton’s pioneering Seawater Greenhouse technology demonstrated how saltwater can transform harsh desert climates into productive growing environments within greenhouses. Three decades of innovation laid the foundation.",
   },
   {
-    tag: "Our hypothesis",
-    title: "It may extend to open fields",
-    body: "Saline-water cooling walls may lower net freshwater requirements in open-field and semi-open desert agriculture by reducing evaporative demand downwind of the wall. Field-scale validation is our next research milestone.",
+    tag: "The Opportunity",
+    title: "Beyond the greenhouse.",
+    body: "What if we could bring the same cooling principles to entire fields? E2Eden is exploring a new approach to desert agriculture — one that could grow more with less freshwater.",
   },
   {
-    tag: "Proposed research",
-    title: "From research to discovery",
-    body: "Proposed instrumented field trials would quantify cooling reach, net freshwater savings, crop stress and yield, salt and soil impacts, and economics under real desert conditions, with results published as measured.",
+    tag: "The Next Frontier",
+    title: "From fields to regions.",
+    body: "Beginning with proposed field trials in the American Southwest, our ambition is to unlock a new generation of water-efficient agriculture and lay the groundwork for regional restoration.",
   },
 ];
 
@@ -42,7 +42,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
         >
           <div className="flex items-center gap-4 mb-6">
             <div className="h-px flex-1 bg-white/10" />
-            <span className="text-amber-400 text-sm font-semibold uppercase tracking-widest">Scientific Rigor</span>
+            <span className="text-amber-400 text-sm font-semibold uppercase tracking-widest">The Science & Opportunity</span>
             <div className="h-px flex-1 bg-white/10" />
           </div>
 
@@ -50,7 +50,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
             Established Science. A New Frontier for Agriculture.
           </h2>
           <p className="text-xl text-white/70 leading-relaxed max-w-4xl mb-14">
-            Decades of evaporative-cooling research demonstrate that saline water can be used to create cooler, more humid growing environments. E2Eden's next challenge is determining whether these benefits can extend beyond enclosed greenhouses into commercially viable open-field agriculture. Our proposed research would measure cooling persistence, crop response, net freshwater savings, environmental impacts, and economic performance under real desert conditions.
+            Saltwater. Sunshine. A different future for desert agriculture. Building on decades of greenhouse innovation, we are exploring how evaporative cooling could reshape the way we grow food in the world's driest regions.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
