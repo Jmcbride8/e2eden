@@ -11,7 +11,6 @@ import RootCauseSection from "../components/home/RootCauseSection";
 import AdminImageUpload from "../components/home/AdminImageUpload";
 import { Button } from "@/components/ui/button";
 import { FertilizerChart, SaltwaterChart } from "../components/home/PopulationCharts";
-import ScienceFrontier from "../components/science/ScienceFrontier";
 import ResearchSiteCard from "../components/home/ResearchSiteCard";
 import ConsortiumGrid from "../components/home/ConsortiumGrid";
 import { SITES, CONSORTIUM } from "../data/mercSites";
@@ -336,9 +335,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        {/* 1b. Established science vs. proposed research */}
-        <ScienceFrontier withQuestions={false} />
 
         {/* The Stakes */}
         <section id="water-shortages" className="py-16 px-6 sm:px-12 bg-black">
