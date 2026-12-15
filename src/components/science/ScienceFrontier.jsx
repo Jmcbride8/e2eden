@@ -16,7 +16,7 @@ const COLUMNS = [
   },
   {
     tag: "Proposed research",
-    title: "Measured, not asserted",
+    title: "From research to discovery",
     body: "Proposed instrumented field trials would quantify cooling reach, net freshwater savings, crop stress and yield, salt and soil impacts, and economics under real desert conditions, with results published as measured.",
   },
 ];
@@ -47,7 +47,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
           </div>
 
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6 text-balance">
-            The Science Is Established. The Next Frontier Must Be Proven.
+            Established Science. A New Frontier for Agriculture.
           </h2>
           <p className="text-xl text-white/70 leading-relaxed max-w-4xl mb-14">
             Decades of evaporative-cooling research demonstrate that saline water can be used to create cooler, more humid growing environments. E2Eden's next challenge is determining whether these benefits can extend beyond enclosed greenhouses into commercially viable open-field agriculture. Our proposed research would measure cooling persistence, crop response, net freshwater savings, environmental impacts, and economic performance under real desert conditions.
@@ -79,7 +79,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
               className="mt-16"
             >
               <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-2xl font-bold text-white">The questions we are testing</h3>
+                <h3 className="text-2xl font-bold text-white">The questions driving our research</h3>
                 <div className="h-px flex-1 bg-white/10" />
               </div>
               <ol className="grid sm:grid-cols-2 gap-x-10 gap-y-6">
@@ -95,7 +95,7 @@ export default function ScienceFrontier({ withQuestions = true, embedded = false
 
           <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <p className="text-white/40 text-sm max-w-2xl">
-              Where a claim cannot be substantiated, it is stated as a hypothesis or left out. Results will be published as measured, including where the hypothesis does not hold.
+              Our research aims to build an evidence base for the next generation of desert agriculture.
             </p>
             <Link
               to={createPageUrl("Innovators")}
