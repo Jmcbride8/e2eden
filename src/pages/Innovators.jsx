@@ -116,7 +116,7 @@ export default function Innovators() {
                 In the early 1990s, Paton developed a greenhouse system using sunshine and seawater to create cool, humid growing environments in the harshest climates. Over three decades, the technology has been built and operated across several continents — from Abu Dhabi to Australia — demonstrating the concept across a range of arid climates. Those installations are covered greenhouse systems; extending the benefit to open fields is the work E2Eden is now proposing.
               </p>
               <p className="text-white/70 leading-relaxed">
-                In 2012, Charlie was elected a Royal Designer for Industry by the Royal Society for the Encouragement of Arts. E2Eden is proud to stand on his shoulders as we test whether this technology can be made to work in open US fields and in the world's most vulnerable farming communities.
+                In 2012, Charlie was elected a Royal Designer for Industry by the Royal Society for the Encouragement of Arts. E2Eden is proud to stand on his shoulders as we propose to test whether this technology can be made to work in open US fields and in the world's most vulnerable farming communities.
               </p>
             </div>
           </div>
