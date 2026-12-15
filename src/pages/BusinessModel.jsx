@@ -53,9 +53,9 @@ export default function BusinessModel() {
             <span className="text-amber-400 text-sm font-semibold uppercase tracking-widest">Business Model Innovation</span>
             <div className="h-px flex-1 bg-white/10" />
           </div>
-          <h1 className="text-5xl sm:text-6xl font-bold mb-6">Make Money to Make a Difference</h1>
+          <h1 className="text-5xl sm:text-6xl font-bold mb-6">Make Conservation Pay</h1>
           <p className="text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
-            Our business vision aligns profit with purpose: turning verified water conservation into economic value.
+            Farmers should prosper by saving water, not by giving up farming. Our business vision is to make verified conservation economically rewarding for growers, water buyers and the communities that depend on them.
           </p>
         </motion.div>
 
@@ -87,7 +87,7 @@ export default function BusinessModel() {
               key: "approach_profit",
               title: "Built for Profit",
               subtitle: "Water as Revenue",
-              body: "The long-term business model is built on water saved rather than crop margin. That depends on a district or market recognizing independently verified savings — which is why measurement sits at the center of our research, not at the end of it. Commercialization would follow verified savings and agreements with water buyers.",
+              body: "Our ambition is to create a new source of value for farmers: verified water savings alongside productive crops. Field measurements and agreements with water districts or buyers would form the foundation of a commercial model.",
               defaultImg: "https://images.unsplash.com/photo-1460925895917-afdab36c3a3f?w=600&h=400&fit=crop"
             },
             {
