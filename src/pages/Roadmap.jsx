@@ -224,14 +224,20 @@ export default function Roadmap() {
           <p className="text-secondary/75 mb-8">Protecting communities from environmental damage is essential. Our longer-term ambition is to help create the conditions for ecological and economic renewal.</p>
           <div className="grid sm:grid-cols-3 gap-5">
             {[
-              ["01", "Suppression", "Control dust and reduce immediate harm from exposed lakebeds."],
-              ["02", "Mitigation", "Stabilize water systems and protect existing communities and habitats."],
-              ["03", "Restoration", "Explore pathways to healthier ecosystems, productive agriculture and renewed regional investment."]
-            ].map(([number, title, body]) => (
-              <div key={number} className="rounded-xl border border-border/20 p-6">
+              ["01", "Suppression", "Control dust and reduce immediate harm from exposed lakebeds.", "https://cdn.prod.website-files.com/61fcb39f40aa4c2166e85c08/62002f2161292b7ca034e907_Salton_Sea_space_7.PNG", "Satellite view of the Salton Sea", "Salton Sea"],
+              ["02", "Mitigation", "Stabilize water systems and protect existing communities and habitats.", "https://media.base44.com/images/public/6993b7c68cee7955d3266d09/957ea08d6_generated_image.png", "Concept illustration of shoreline habitat and water infrastructure", "Concept illustration"],
+              ["03", "Restoration", "Explore pathways to healthier ecosystems, productive agriculture and renewed regional investment.", "https://media.base44.com/images/public/6993b7c68cee7955d3266d09/92d3ade08_generated_image.png", "Concept illustration of productive desert agriculture", "Future vision"]
+            ].map(([number, title, body, image, alt, caption]) => (
+              <div key={number} className="overflow-hidden rounded-xl border border-border/20">
+                <div className="relative aspect-[16/10] bg-muted/10">
+                  <img src={image} alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                  <span className="absolute bottom-2 right-2 rounded bg-black/70 px-2 py-1 text-[10px] text-white">{caption}</span>
+                </div>
+                <div className="p-6">
                 <p className="text-amber-400 text-xs font-semibold mb-3">{number}</p>
                 <h3 className="text-xl font-semibold text-background mb-3">{title}</h3>
                 <p className="text-secondary/75 text-sm leading-relaxed">{body}</p>
+                </div>
               </div>
             ))}
           </div>
