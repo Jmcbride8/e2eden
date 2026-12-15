@@ -55,7 +55,7 @@ export default function BusinessModel() {
           </div>
           <h1 className="text-5xl sm:text-6xl font-bold mb-6">Make Money to Make a Difference</h1>
           <p className="text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
-            Our business model aligns profit with purpose, turning water conservation into a bankable asset.
+            Our proposed business model seeks to align profit with purpose by monetizing independently verified water conservation, if technically, legally and commercially viable.
           </p>
         </motion.div>
 
@@ -73,14 +73,14 @@ export default function BusinessModel() {
               key: "approach_covers",
               title: "Removing the Covers",
               subtitle: "Open-Air Cooling Walls",
-              body: "The USA grows mechanized field crops that require heavy equipment and large spaces. Traditional greenhouse covers would block machinery and reduce efficiency. Our open-air saltwater cooling walls provide the climate benefits without the infrastructure constraints — designed for American agriculture.",
+              body: "The USA grows mechanized field crops that require heavy equipment and large spaces. Traditional greenhouse covers would block machinery and reduce efficiency. We propose to evaluate open-air saltwater cooling walls designed to accommodate mechanized American agriculture; their climate benefits and economics remain to be validated in U.S. fields.",
               defaultImg: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&h=400&fit=crop"
             },
             {
               key: "approach_brines",
               title: "Underground Brines",
               subtitle: "A Cheaper Cooling Input",
-              body: "Large volumes of brackish groundwater sit beneath the Southwest — mineral-rich water unsuitable for drinking or irrigation without treatment. Where a site has a usable supply, it is a far cheaper cooling input than freshwater, and it is not competing with cities or crops. Availability varies by location, which is one of the first things our field program assesses.",
+              body: "Large volumes of brackish groundwater sit beneath the Southwest — mineral-rich water unsuitable for drinking or irrigation without treatment. Where a suitable supply exists, saline water could be a lower-cost cooling input, subject to access rights, competing uses, pumping and salt-management costs. Availability varies by location, which is one of the first things our field program assesses.",
               defaultImg: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop"
             },
             {
@@ -94,7 +94,7 @@ export default function BusinessModel() {
               key: "approach_capital",
               title: "Capital Markets Access",
               subtitle: "Silicon Valley Velocity",
-              body: "California's venture capital ecosystem enables us to access capital at speed and scale. We're not constrained by ag-industry timelines or traditional farm finance. We move like a tech company — rapidly deploying capital, iterating at scale, and capturing markets before competition emerges.",
+              body: "We intend to pursue venture and other appropriate funding to support staged research, pilot validation and eventual commercialization. Capital availability and deployment timelines are not assured.",
               defaultImg: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop"
             }].
             map((card, idx) =>
