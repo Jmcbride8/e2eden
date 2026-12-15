@@ -11,6 +11,7 @@ import ProtectedRoute from '@/components/ProtectedRoute';
 import ProjectDetails from './pages/ProjectDetails';
 import USAPilotProject from './pages/USAPilotProject';
 import Roadmap from './pages/Roadmap';
+import WaterWars from './pages/WaterWars';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -89,6 +90,7 @@ const AuthenticatedApp = () => {
       <Route path="/project/:id" element={<LayoutWrapper currentPageName="ProjectDetails"><ProjectDetails /></LayoutWrapper>} />
       <Route path="/usa-pilot-project" element={<LayoutWrapper currentPageName="USAPilotProject"><USAPilotProject /></LayoutWrapper>} />
       <Route path="/roadmap" element={<LayoutWrapper currentPageName="Roadmap"><Roadmap /></LayoutWrapper>} />
+      <Route path="/WaterWars" element={<LayoutWrapper currentPageName="WaterWars"><WaterWars /></LayoutWrapper>} />
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );
