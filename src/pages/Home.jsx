@@ -123,14 +123,14 @@ export default function Home() {
           className="absolute top-20 sm:top-28 left-6 sm:left-8 right-6 sm:right-auto z-10 max-w-md">
 
         <h2 className="text-3xl sm:text-4xl font-bold tracking-tight leading-tight text-white/90">
-          Revolutionizing water,
+          Engineering abundance.
           <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-400">
-            to feed humanity, and turn deserts green
+            More food. More water. A greener world.
           </span>
         </h2>
         <p className="text-sm mt-2 leading-relaxed max-w-sm text-white/90">
-          Building on Charlie Paton’s pioneering Seawater Greenhouse technology, we aim to bring saltwater cooling to open-field agriculture. Our next step: field validation in the American Southwest.
+          We are building on Charlie Paton’s pioneering Seawater Greenhouse technology to rethink desert agriculture. Our first mission: validate saltwater cooling in open fields across the American Southwest.
         </p>
         <div className="mt-3 mb-0 lg:mb-0">
           <div className="flex flex-wrap gap-3">
@@ -580,16 +580,17 @@ export default function Home() {
                 <div className="h-px flex-1 bg-white/10" />
               </div>
               <h2 className="text-6xl font-bold mb-8 text-white">
-                Together, We Can Change THIS World
+                Rebuild the farms. Restore the seas.
               </h2>
               <p className="text-2xl leading-relaxed mb-6 text-white/80">
-                Feed 10 billion people. Save our water. Make deserts bloom.
+                A future where thriving farms, growing cities and restored ecosystems no longer have to compete for every drop.
               </p>
 
               <p className="text-2xl font-bold text-amber-400 mb-12">
-                The next green revolution starts now. Join us.
+                The next green revolution begins in the field.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Link to="/Roadmap"><Button className="bg-amber-500 hover:bg-amber-600 text-black px-10 py-7 text-xl font-semibold">Explore the Roadmap</Button></Link>
                 {isAdmin && (
                   <Link to="/Partnerships">
                     <Button className="bg-amber-500 hover:bg-amber-600 text-white px-10 py-7 text-xl font-semibold shadow-2xl shadow-amber-500/30">
